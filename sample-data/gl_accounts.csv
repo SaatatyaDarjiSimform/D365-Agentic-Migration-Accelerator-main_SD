@@ -1,0 +1,21 @@
+account_code,account_name,account_type,is_active,balance
+ACC-0000,Account 0,Asset,true,1000.00
+ACC-0001,Account 1,Liability,true,1100.00
+ACC-0002,Account 2,Equity,true,1200.00
+ACC-0003,Account 3,Asset,false,1300.00
+ACC-0004,Account 4,Liability,true,1400.00
+ACC-0005,Account 5,Equity,true,1500.00
+ACC-0006,Account 6,Asset,true,1600.00
+ACC-0007,Account 7,Liability,true,1700.00
+ACC-0008,Account 8,Equity,false,1800.00
+ACC-0009,Account 9,Asset,true,1900.00
+ACC-0010,Account 10,Liability,true,2000.00
+ACC-0011,Account 11,Equity,true,2100.00
+ACC-0012,Account 12,Asset,true,2200.00
+ACC-0013,Account 13,Liability,false,2300.00
+ACC-0014,Account 14,Equity,true,2400.00
+ACC-0015,Account 15,Asset,true,2500.00
+ACC-0016,Account 16,Liability,true,2600.00
+ACC-0017,Account 17,Equity,true,2700.00
+ACC-0018,Account 18,Asset,false,2800.00
+ACC-0019,Account 19,Liability,true,2900.00

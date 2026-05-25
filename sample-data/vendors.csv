@@ -1,0 +1,11 @@
+id,vendor_code,name,email,bank_account,payment_terms,city
+1,VEND-0000,Vendor 0 LLC,ap@vendor0.com,ACC00000000,Net30,City 0
+2,VEND-0001,Vendor 1 LLC,ap@vendor1.com,ACC00000001,Net30,City 1
+3,VEND-0002,Vendor 2 LLC,ap@vendor2.com,ACC00000002,Net30,City 2
+4,VEND-0003,Vendor 3 LLC,ap@vendor3.com,ACC00000003,Net30,City 3
+5,VEND-0004,Vendor 4 LLC,ap@vendor4.com,ACC00000004,Net30,City 4
+6,VEND-0005,Vendor 5 LLC,ap@vendor5.com,ACC00000005,Net30,City 0
+7,VEND-0006,Vendor 6 LLC,ap@vendor6.com,ACC00000006,Net30,City 1
+8,VEND-0007,Vendor 7 LLC,ap@vendor7.com,ACC00000007,Net30,City 2
+9,VEND-0008,Vendor 8 LLC,ap@vendor8.com,ACC00000008,Net30,City 3
+10,VEND-0009,Vendor 9 LLC,ap@vendor9.com,ACC00000009,Net30,City 4

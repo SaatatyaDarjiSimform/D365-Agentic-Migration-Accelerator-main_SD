@@ -1,0 +1,70 @@
+services:
+  # ─── PostgreSQL Database ───
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: migration_accel
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    networks:
+      - migration_net
+
+  # ─── FastAPI Backend ───
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      # 'postgres' refers to the database service above (Docker internal network)
+      DATABASE_URL: postgresql+asyncpg://postgres:postgres@postgres:5432/migration_accel
+      KEY_VAULT_URL: ""
+      KEY_VAULT_ENABLED: "false"
+      UPLOAD_DIR: /app/uploads
+      CORS_ORIGINS: '["http://localhost:5173","http://localhost:3000"]'
+      OLLAMA_ENABLED: "true"
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+      OLLAMA_MODEL: qwen2.5:7b
+    volumes:
+      # Live reload: maps local code changes into the container
+      - ./backend/app:/app/app
+      # Persist uploaded CSV files even if container restarts
+      - upload_data:/app/uploads
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - migration_net
+
+  # ─── Vite React Frontend ───
+  frontend:
+    build: ./frontend
+    ports:
+      - "5173:5173"
+    environment:
+      # Tells the browser to call the backend on localhost port 8000
+      VITE_API_URL: http://localhost:8000
+    volumes:
+      # Live reload: maps local code changes into the container
+      - ./frontend/src:/app/src
+      - ./frontend/index.html:/app/index.html
+    depends_on:
+      - backend
+    networks:
+      - migration_net
+
+volumes:
+  pgdata:
+  upload_data:
+
+networks:
+  migration_net:
+    name: migration_net

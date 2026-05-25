@@ -1,0 +1,16 @@
+id,customer_code,name,email,phone,tax_id,credit_limit,city,created_date
+1,CUST-0000,Customer 0 Inc.,contact@customer0.com,+1-555-0000,TAX-000000,10000.00,City 0,2024-01-01
+2,CUST-0001,Customer 1 Inc.,,+1-555-0001,,10500.00,City 1,2024-01-02
+3,CUST-0002,Customer 2 Inc.,contact@customer2.com,,TAX-000002,11000.00,City 2,2024-01-03
+4,CUST-0003,Customer 3 Inc.,contact@customer3.com,+1-555-0003,,11500.00,City 3,2024-01-04
+5,CUST-0004,Customer 4 Inc.,,+1-555-0004,TAX-000004,12000.00,City 4,2024-01-05
+6,CUST-0005,Customer 5 Inc.,contact@customer5.com,+1-555-0005,,12500.00,City 5,2024-01-06
+7,CUST-0006,Customer 6 Inc.,contact@customer6.com,,TAX-000006,13000.00,City 6,2024-01-07
+8,CUST-0007,Customer 7 Inc.,contact@customer7.com,+1-555-0007,,13500.00,City 7,2024-01-08
+9,CUST-0008,Customer 8 Inc.,,+1-555-0008,TAX-000008,14000.00,City 8,2024-01-09
+10,CUST-0009,Customer 9 Inc.,contact@customer9.com,+1-555-0009,,14500.00,City 9,2024-01-10
+11,CUST-0010,Customer 10 Inc.,contact@customer10.com,,TAX-000010,15000.00,City 0,2024-01-11
+12,CUST-0011,Customer 11 Inc.,,+1-555-0011,,15500.00,City 1,2024-01-12
+13,CUST-0012,Customer 12 Inc.,contact@customer12.com,+1-555-0012,TAX-000012,16000.00,City 2,2024-01-13
+14,CUST-0013,Customer 13 Inc.,contact@customer13.com,,,16500.00,City 3,2024-01-14
+15,CUST-0014,Customer 14 Inc.,,+1-555-0014,TAX-000014,17000.00,City 4,2024-01-15

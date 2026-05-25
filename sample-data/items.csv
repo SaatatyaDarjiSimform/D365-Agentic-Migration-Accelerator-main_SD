@@ -1,0 +1,16 @@
+id,item_code,item_name,item_group,unit_price,inventory_unit,is_stocked
+1,ITEM-00000,Item 0,Group 0,10.00,Each,true
+2,ITEM-00001,Item 1,Group 1,10.50,Each,true
+3,ITEM-00002,Item 2,Group 2,11.00,Each,true
+4,ITEM-00003,Item 3,Group 3,11.50,Each,true
+5,ITEM-00004,Item 4,Group 4,12.00,Each,true
+6,ITEM-00005,Item 5,Group 0,12.50,Each,true
+7,ITEM-00006,Item 6,Group 1,13.00,Each,true
+8,ITEM-00007,Item 7,Group 2,13.50,Each,true
+9,ITEM-00008,Item 8,Group 3,14.00,Each,true
+10,ITEM-00009,Item 9,Group 4,14.50,Each,false
+11,ITEM-00010,Item 10,Group 0,15.00,Each,true
+12,ITEM-00011,Item 11,Group 1,15.50,Each,true
+13,ITEM-00012,Item 12,Group 2,16.00,Each,true
+14,ITEM-00013,Item 13,Group 3,16.50,Each,true
+15,ITEM-00014,Item 14,Group 4,17.00,Each,true
